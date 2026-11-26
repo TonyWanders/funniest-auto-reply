@@ -1,0 +1,6 @@
+kit/
+kit.zip
+requirements.json
+__pycache__/
+*.pyc
+entry.txt
